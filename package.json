@@ -1,0 +1,30 @@
+{
+  "name": "erzam-bayu-portfolio",
+  "version": "1.0.0",
+  "description": "Neobrutalism portfolio website for Erzam Bayu",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "deploy": "npm run build && gh-pages -d dist"
+  },
+  "keywords": [
+    "portfolio",
+    "neobrutalism",
+    "web-development",
+    "vite"
+  ],
+  "author": "Erzam Bayu",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "gh-pages": "^6.0.0",
+    "terser": "^5.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Erzambayu/Erzambayu.github.io.git"
+  },
+  "homepage": "https://Erzambayu.github.io"
+}

@@ -1,0 +1,198 @@
+/* Mobile Fix CSS - High Priority Mobile Styles */
+
+/* Force mobile layout for screens smaller than 768px */
+@media screen and (max-width: 767px) {
+    /* Navigation - Force mobile navigation */
+    .nav-menu {
+        display: none !important;
+        position: fixed !important;
+        top: 0 !important;
+        left: 0 !important;
+        width: 100% !important;
+        height: 100vh !important;
+        background-color: var(--color-secondary) !important;
+        border: var(--border-thick) solid var(--color-primary) !important;
+        flex-direction: column !important;
+        justify-content: center !important;
+        align-items: center !important;
+        z-index: 1000 !important;
+    }
+    
+    .nav-menu.active {
+        display: flex !important;
+    }
+    
+    .hamburger {
+        display: flex !important;
+        flex-direction: column !important;
+        cursor: pointer !important;
+        z-index: 1001 !important;
+        padding: var(--spacing-sm) !important;
+        background: none !important;
+        border: none !important;
+    }
+    
+    /* About Section - Force column layout */
+    .about-content {
+        display: flex !important;
+        flex-direction: column !important;
+        grid-template-columns: none !important;
+        text-align: center !important;
+        gap: var(--spacing-lg) !important;
+    }
+    
+    /* Skills - Force single column */
+    .skills-grid {
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+        gap: var(--spacing-md) !important;
+    }
+    
+    /* Fix skill bars visibility in mobile */
+    .skill-level {
+        display: flex !important;
+        flex-direction: row !important;
+        align-items: center !important;
+        gap: var(--spacing-sm) !important;
+        margin-bottom: var(--spacing-sm) !important;
+    }
+    
+    .skill-name {
+        min-width: 80px !important;
+        text-align: left !important;
+        font-size: var(--font-size-sm) !important;
+    }
+    
+    .skill-bar {
+        flex: 1 !important;
+        height: 15px !important;
+        background-color: var(--color-secondary) !important;
+        border: var(--border-thin) solid var(--color-primary) !important;
+        position: relative !important;
+        overflow: hidden !important;
+    }
+    
+    .skill-progress {
+        height: 100% !important;
+        background-color: var(--color-accent-1) !important;
+        border-right: var(--border-thin) solid var(--color-primary) !important;
+        transition: width 1s ease-in-out !important;
+        position: relative !important;
+    }
+    
+    .skill-percentage {
+        min-width: 35px !important;
+        text-align: right !important;
+        font-size: var(--font-size-sm) !important;
+        font-weight: var(--font-weight-bold) !important;
+    }
+    
+    /* Portfolio - Force single column */
+    .projects-grid {
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+        gap: var(--spacing-lg) !important;
+    }
+    
+    /* Contact - Force column layout */
+    .contact-content {
+        display: flex !important;
+        flex-direction: column !important;
+        grid-template-columns: none !important;
+        gap: var(--spacing-lg) !important;
+    }
+    
+    /* Timeline - Adjust for mobile */
+    .timeline::before {
+        left: 15px !important;
+    }
+    
+    .timeline-item {
+        padding-left: calc(40px + var(--spacing-sm)) !important;
+    }
+    
+    .timeline-marker {
+        left: 10px !important;
+        width: 15px !important;
+        height: 15px !important;
+    }
+    
+    /* Footer - Force column layout */
+    .footer-content {
+        display: flex !important;
+        flex-direction: column !important;
+        text-align: center !important;
+        gap: var(--spacing-md) !important;
+    }
+    
+    .footer-links {
+        display: flex !important;
+        flex-direction: column !important;
+        gap: var(--spacing-sm) !important;
+    }
+    
+    /* Section padding adjustment */
+    section {
+        padding: var(--spacing-lg) var(--spacing-md) !important;
+        min-height: auto !important;
+    }
+    
+    /* Hero specific */
+    .hero {
+        min-height: calc(100vh - 70px) !important;
+        padding: var(--spacing-xl) var(--spacing-md) !important;
+        text-align: center !important;
+    }
+    
+    .hero h1 {
+        font-size: 2rem !important;
+        line-height: 1.1 !important;
+    }
+    
+    .hero p {
+        font-size: 1rem !important;
+    }
+}
+
+/* Extra Small Mobile - Additional fixes */
+@media screen and (max-width: 479px) {
+    .hero h1 {
+        font-size: 1.75rem !important;
+    }
+    
+    .filter-btn {
+        font-size: 0.75rem !important;
+        padding: 0.5rem 0.75rem !important;
+    }
+    
+    .timeline-content {
+        padding: var(--spacing-sm) !important;
+    }
+    
+    .project-content {
+        padding: var(--spacing-sm) !important;
+    }
+    
+    .contact-form,
+    .contact-info {
+        padding: var(--spacing-md) !important;
+    }
+    
+    /* Fix overlapping decorative elements in contact section */
+    .contact-info::before {
+        display: none !important;
+    }
+    
+    .contact-form::before {
+        display: none !important;
+    }
+    
+    .contact-info h3 {
+        margin-top: 0 !important;
+        margin-bottom: var(--spacing-md) !important;
+        font-size: var(--font-size-md) !important;
+        position: relative !important;
+        z-index: 10 !important;
+        color: var(--color-primary) !important;
+    }
+}
