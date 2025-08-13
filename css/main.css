@@ -282,13 +282,15 @@ main {
     position: relative;
 }
 
-/* Experience Section */
-.experience {
+/* Experience & Education Sections */
+.experience,
+.education {
     background-color: var(--color-accent-2);
     position: relative;
 }
 
-.experience::before {
+.experience::before,
+.education::before {
     content: '';
     position: absolute;
     top: 0;
@@ -298,7 +300,8 @@ main {
     background-color: var(--color-primary);
 }
 
-.experience h2 {
+.experience h2,
+.education h2 {
     font-size: var(--font-size-xxl);
     font-weight: var(--font-weight-black);
     text-transform: uppercase;
@@ -308,7 +311,8 @@ main {
     position: relative;
 }
 
-.experience h2::after {
+.experience h2::after,
+.education h2::after {
     content: '';
     position: absolute;
     bottom: -10px;
