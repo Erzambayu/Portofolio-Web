@@ -347,24 +347,29 @@
         gap: var(--spacing-sm);
     }
     
-    /* Contact Mobile */
-    .contact-content {
-        grid-template-columns: 1fr;
-        gap: var(--spacing-lg);
+    /* Contact Mobile - Updated for simplified contact */
+    .contact-content-simple {
+        max-width: 100%;
+        padding: 0 var(--spacing-md);
     }
     
-    /* Hide decorative elements in contact section for mobile */
-    .contact-form::before,
-    .contact-info::before {
+    .contact-info-centered {
+        padding: var(--spacing-lg);
+        margin: 0 var(--spacing-sm);
+    }
+    
+    .contact-info-centered::before {
         display: none;
     }
     
-    .contact-info h3 {
-        margin-top: 0;
-        margin-bottom: var(--spacing-md);
+    .contact-info-centered h3 {
+        font-size: var(--font-size-lg);
+        margin-bottom: var(--spacing-sm);
+    }
+    
+    .contact-info-centered p {
         font-size: var(--font-size-md);
-        position: relative;
-        z-index: 10;
+        margin-bottom: var(--spacing-md);
     }
     
     /* Footer Mobile */

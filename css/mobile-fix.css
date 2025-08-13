@@ -173,26 +173,28 @@
         padding: var(--spacing-sm) !important;
     }
     
-    .contact-form,
-    .contact-info {
+    /* Contact Mobile - Updated for simplified contact */
+    .contact-content-simple {
+        max-width: 100% !important;
+        padding: 0 var(--spacing-sm) !important;
+    }
+    
+    .contact-info-centered {
         padding: var(--spacing-md) !important;
+        margin: 0 !important;
     }
     
-    /* Fix overlapping decorative elements in contact section */
-    .contact-info::before {
+    .contact-info-centered::before {
         display: none !important;
     }
     
-    .contact-form::before {
-        display: none !important;
-    }
-    
-    .contact-info h3 {
-        margin-top: 0 !important;
-        margin-bottom: var(--spacing-md) !important;
+    .contact-info-centered h3 {
         font-size: var(--font-size-md) !important;
-        position: relative !important;
-        z-index: 10 !important;
-        color: var(--color-primary) !important;
+        margin-bottom: var(--spacing-xs) !important;
+    }
+    
+    .contact-info-centered p {
+        font-size: var(--font-size-sm) !important;
+        margin-bottom: var(--spacing-md) !important;
     }
 }

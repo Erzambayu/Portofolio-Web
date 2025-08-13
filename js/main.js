@@ -10,7 +10,7 @@ function initializeApp() {
     setupNavigation();
     setupMobileMenu();
     setupSmoothScrolling();
-    setupContactForm();
+    // setupContactForm(); // Removed - no contact form anymore
     setupSkills();
     setupPortfolio();
     setupScrollAnimations();
