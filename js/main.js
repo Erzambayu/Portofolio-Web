@@ -367,63 +367,103 @@ function setupPortfolio() {
     const projectsData = [
         {
             id: 1,
-            title: 'Corporate Network Infrastructure Setup',
-            description: 'Comprehensive network infrastructure design and implementation for corporate clients, including router, switch, and firewall configuration with optimal performance monitoring.',
+            title: 'BudgetKu - Finance Management App',
+            description: 'Modern financial management application with predictive analysis and elegant UI. Features include expense tracking, budget planning, and financial insights with interactive charts.',
             image: './assets/images/project1.jpg',
-            tech: ['Cisco Router', 'Layer 3 Switch', 'Firewall', 'Network Monitoring', 'VLAN'],
-            category: 'network',
-            liveUrl: 'https://github.com/Erzambayu',
-            githubUrl: 'https://github.com/Erzambayu'
+            tech: ['JavaScript', 'Chart.js', 'Local Storage', 'Responsive Design'],
+            category: 'web',
+            liveUrl: 'https://github.com/Erzambayu/BudgetKu',
+            githubUrl: 'https://github.com/Erzambayu/BudgetKu'
         },
         {
             id: 2,
-            title: 'Server Administration & Maintenance',
-            description: 'Complete server management solution including Windows/Linux server setup, maintenance, database backup systems, and performance optimization.',
+            title: 'WA-BOT - WhatsApp Bot',
+            description: 'Popular WhatsApp bot with 19 stars and 4 forks. Automated messaging system with advanced features for customer service and engagement.',
             image: './assets/images/project2.jpg',
-            tech: ['Windows Server', 'Linux', 'Database Backup', 'Performance Monitoring'],
-            category: 'infrastructure',
-            liveUrl: 'https://github.com/Erzambayu',
-            githubUrl: 'https://github.com/Erzambayu'
+            tech: ['JavaScript', 'WhatsApp API', 'Node.js', 'Automation'],
+            category: 'automation',
+            liveUrl: 'https://github.com/Erzambayu/WA-BOT',
+            githubUrl: 'https://github.com/Erzambayu/WA-BOT'
         },
         {
             id: 3,
-            title: 'IT Support Help Desk System',
-            description: 'Implemented comprehensive IT support system for efficient troubleshooting, ticket management, and customer service delivery across multiple corporate environments.',
+            title: 'Taskflow - Project Management',
+            description: 'TypeScript-based project management tool with task tracking, team collaboration, and productivity analytics. Features modern UI and real-time updates.',
             image: './assets/images/project3.jpg',
-            tech: ['Ticketing System', 'Remote Support', 'Hardware Diagnostics', 'Customer Service'],
-            category: 'support',
-            liveUrl: 'https://github.com/Erzambayu',
-            githubUrl: 'https://github.com/Erzambayu'
+            tech: ['TypeScript', 'React', 'Node.js', 'Database'],
+            category: 'web',
+            liveUrl: 'https://github.com/Erzambayu/taskflow',
+            githubUrl: 'https://github.com/Erzambayu/taskflow'
         },
         {
             id: 4,
-            title: 'Network Security Implementation',
-            description: 'Advanced network security configuration including firewall rules, access control, network segmentation, and security monitoring for enterprise clients.',
+            title: 'Toko Aplikasi Premium',
+            description: 'Premium application store platform built with JavaScript. Features app listings, user reviews, secure payments, and download management system.',
             image: './assets/images/project4.jpg',
-            tech: ['Firewall Configuration', 'Access Control', 'VPN Setup', 'Security Monitoring'],
-            category: 'network',
-            liveUrl: 'https://github.com/Erzambayu',
-            githubUrl: 'https://github.com/Erzambayu'
+            tech: ['JavaScript', 'Payment Gateway', 'User Management', 'Security'],
+            category: 'web',
+            liveUrl: 'https://github.com/Erzambayu/toko-aplikasi-premium',
+            githubUrl: 'https://github.com/Erzambayu/toko-aplikasi-premium'
         },
         {
             id: 5,
-            title: 'Game Promotion Campaign Management',
-            description: 'Strategic game promotion initiatives with team leadership, customer engagement analytics, and performance tracking for digital entertainment products.',
+            title: 'Cek Rekening Indonesia',
+            description: 'Modern website for checking Indonesian bank account holder names for free and easily. Built with TypeScript for reliability and type safety.',
             image: './assets/images/project5.jpg',
-            tech: ['Team Leadership', 'Customer Analytics', 'Marketing Strategy', 'Performance Tracking'],
-            category: 'marketing',
-            liveUrl: 'https://github.com/Erzambayu',
-            githubUrl: 'https://github.com/Erzambayu'
+            tech: ['TypeScript', 'Bank API', 'Security', 'Responsive Design'],
+            category: 'web',
+            liveUrl: 'https://github.com/Erzambayu/cek-rekening-indonesia',
+            githubUrl: 'https://github.com/Erzambayu/cek-rekening-indonesia'
         },
         {
             id: 6,
-            title: 'Network Troubleshooting Toolkit',
-            description: 'Developed systematic network troubleshooting procedures and diagnostic tools for rapid issue identification and resolution in corporate environments.',
+            title: 'Age Calculator',
+            description: 'Modern, responsive age calculator web application with dark mode support and bilingual interface (Indonesian and English). Forked and enhanced with additional features.',
             image: './assets/images/project6.jpg',
-            tech: ['Network Diagnostics', 'Troubleshooting Tools', 'Performance Analysis', 'Documentation'],
-            category: 'network',
-            liveUrl: 'https://github.com/Erzambayu',
-            githubUrl: 'https://github.com/Erzambayu'
+            tech: ['JavaScript', 'Dark Mode', 'i18n', 'Local Storage'],
+            category: 'web',
+            liveUrl: 'https://github.com/Erzambayu/age-calculator',
+            githubUrl: 'https://github.com/Erzambayu/age-calculator'
+        },
+        {
+            id: 7,
+            title: 'Birthday Animation',
+            description: 'Beautiful Happy Birthday animation design created with pure CSS3 and HTML5. Features smooth animations and celebratory effects.',
+            image: './assets/images/project7.jpg',
+            tech: ['CSS3', 'HTML5', 'Animations', 'Pure CSS'],
+            category: 'design',
+            liveUrl: 'https://github.com/Erzambayu/birthday.githup.io',
+            githubUrl: 'https://github.com/Erzambayu/birthday.githup.io'
+        },
+        {
+            id: 8,
+            title: 'ThisForYou - Interactive Love Message',
+            description: 'Beautiful and interactive love message website with animations, sweet alerts, and special effects. Perfect for expressing feelings to someone special.',
+            image: './assets/images/project8.jpg',
+            tech: ['JavaScript', 'Animations', 'Sweet Alert', 'Interactive UI'],
+            category: 'design',
+            liveUrl: 'https://github.com/Erzambayu/ThisForYou',
+            githubUrl: 'https://github.com/Erzambayu/ThisForYou'
+        },
+        {
+            id: 9,
+            title: 'UserRecon - Social Media Investigation',
+            description: 'Find usernames across over 30 modern social networks (2025). Useful for investigations to determine username usage across different platforms.',
+            image: './assets/images/project9.jpg',
+            tech: ['Shell Script', 'API Integration', 'Social Media', 'Investigation Tools'],
+            category: 'tools',
+            liveUrl: 'https://github.com/Erzambayu/userrecon',
+            githubUrl: 'https://github.com/Erzambayu/userrecon'
+        },
+        {
+            id: 10,
+            title: 'WebSales - E-commerce Platform',
+            description: 'Complete e-commerce solution with product management, shopping cart, user authentication, and payment processing. Built with modern web technologies.',
+            image: './assets/images/project10.jpg',
+            tech: ['HTML', 'JavaScript', 'E-commerce', 'Payment System'],
+            category: 'web',
+            liveUrl: 'https://github.com/Erzambayu/websales',
+            githubUrl: 'https://github.com/Erzambayu/websales'
         }
     ];
 
