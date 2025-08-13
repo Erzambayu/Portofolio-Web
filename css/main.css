@@ -797,6 +797,10 @@ main {
     text-transform: uppercase;
     margin-bottom: var(--spacing-sm);
     color: var(--color-primary);
+    line-height: 1.2;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+    hyphens: auto;
 }
 
 .project-description {

@@ -2,7 +2,7 @@ import { defineConfig } from 'vite'
 
 export default defineConfig({
   // Base URL for GitHub Pages deployment
-  base: '/Portofolio/', // Repository name for GitHub Pages
+  base: '/Portofolio-Web/', // Repository name for GitHub Pages
   
   // Build configuration
   build: {
